@@ -22,18 +22,11 @@ const Header = () => {
 
   return (
     <header className="header">
-      {/* Top Bar for Socials and Quick Info */}
+      {/* Top Bar for Quick Info */}
       <div style={{ backgroundColor: 'var(--color-primary)', color: 'white', padding: '0.5rem 0' }}>
         <div className="container flex justify-between items-center text-sm">
           <div>
             <span>Call Us: 952-769-9450</span>
-          </div>
-          <div className="flex gap-4">
-            <a href="#" className="hover:text-gray-300">FB</a>
-            <a href="#" className="hover:text-gray-300">TW</a>
-            <a href="#" className="hover:text-gray-300">IN</a>
-            <a href="#" className="hover:text-gray-300">IG</a>
-            <a href="#" className="hover:text-gray-300">YT</a>
           </div>
         </div>
       </div>

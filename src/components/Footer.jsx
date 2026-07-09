@@ -12,13 +12,6 @@ const Footer = () => {
           <p className="mb-4 text-sm" style={{ color: 'rgba(255, 255, 255, 0.8)' }}>
             Revolutionizing Healthcare through compassionate service. Excellent quality healthcare services in order to allow our valued clients to live their best life!
           </p>
-          <div className="flex gap-4 font-bold">
-            <a href="#">FB</a>
-            <a href="#">TW</a>
-            <a href="#">IN</a>
-            <a href="#">IG</a>
-            <a href="#">YT</a>
-          </div>
         </div>
 
         <div>
