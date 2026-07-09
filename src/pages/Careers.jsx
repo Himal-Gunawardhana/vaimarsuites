@@ -29,7 +29,7 @@ const Careers = () => {
             </div>
           </div>
 
-          <h3 className="text-2xl font-bold mb-6">Current Openings</h3>
+          <h3 className="text-2xl font-bold mb-6 mt-8">Current Openings</h3>
           <div className="flex flex-col gap-4">
             {/* Job Posting 1 */}
             <div className="card flex flex-col md:flex-row justify-between items-center gap-4">
