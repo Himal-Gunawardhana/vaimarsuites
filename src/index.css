@@ -1,9 +1,9 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
 
 :root {
-  --color-primary: #19880f;
-  --color-primary-light: #2ca320;
-  --color-secondary: #12630a;
+  --color-primary: #009800;
+  --color-primary-light: #00B608;
+  --color-secondary: #007B13;
   --color-accent: #2dd4bf;
   --color-bg: #f8fafc;
   --color-surface: #ffffff;
@@ -210,7 +210,12 @@ img {
 }
 
 .footer {
-  background-color: var(--color-primary);
+  background: radial-gradient(
+    circle at center,
+    #00C20A 0%,
+    #009B05 55%,
+    #006F12 100%
+  );
   color: var(--color-surface);
   padding-top: 4rem;
   padding-bottom: 2rem;
@@ -233,7 +238,12 @@ img {
 
 /* Page Header */
 .page-header {
-  background: var(--color-primary);
+  background: radial-gradient(
+    circle at center,
+    #00C20A 0%,
+    #009B05 55%,
+    #006F12 100%
+  );
   color: white;
   padding: 4rem 0;
   text-align: center;
@@ -254,3 +264,12 @@ img {
 .shadow-2xl { box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.25); }
 .border-4 { border-width: 4px; border-style: solid; }
 .border-white { border-color: #ffffff; }
+
+.bg-primary {
+  background: radial-gradient(
+    circle at center,
+    #00C20A 0%,
+    #009B05 55%,
+    #006F12 100%
+  );
+}
